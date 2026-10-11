@@ -7,6 +7,20 @@
 - New preventive rule: When a requested feature requires minimal JS, keep it to a small inline vanilla script (no framework, no build), theme via CSS custom properties, preserve the default (light) appearance pixel-for-pixel, and update the README's "no JavaScript" claim so docs stay accurate.
 - Where applied: `index.html` inline theme scripts + toggle button, `styles.css` CSS variables and `.theme-toggle`, README "Theme" section.
 
+## 2026-10-11
+- Date: 2026-10-11
+- Correction received: The Benjamin Van Durme project ended in May 2026.
+- Root cause: The project retained its old Present end date after the current affiliation was removed from the bio.
+- New preventive rule: When an affiliation ends, check related project dates for stale current-status claims and use the confirmed end date.
+- Where applied: Updated Transparent Reasoning with Large Language Models to September 2024 through May 2026.
+
+## 2026-10-10
+- Date: 2026-10-10
+- Correction received: Akhil is no longer a student researcher; remove that claim.
+- Root cause: The Mercor update retained the old bio's current student researcher affiliation without verifying that it remained accurate.
+- New preventive rule: When updating current employment, use confirmed current affiliations in the bio and metadata rather than carrying forward older status claims.
+- Where applied: Removed the student researcher sentence from About Me and replaced the Johns Hopkins researcher claim in description metadata with Mercor.
+
 ## 2026-07-03
 - Date: 2026-07-03
 - Correction received: Static conversion must preserve the previous visual style exactly, and production must not be deployed unless explicitly requested.
